@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 
-<title>American Legal Voice | US Legal Help & Attorney Resources</title>
+<title>American Legal Voice | Free & Paid Legal Help in the USA</title>
 
-<meta name="description" content="Explore US legal information, immigration, family law, business law, and resources for finding licensed attorneys across the United States.">
+<meta name="description" content="Request free initial legal help or paid consultations from American Legal Voice. Nationwide inquiries; services subject to attorney authorization and availability.">
 
 <link rel="canonical" href="https://americanlegalvoice.com/">
 
@@ -239,6 +239,41 @@ gap:15px;
 
 }
 
+
+:focus-visible{outline:3px solid #2679d1;outline-offset:4px}
+button,input,select{font:inherit}
+button.btn{border:0;cursor:pointer}
+.btn-outline{background:transparent;color:white;border:1px solid #e7c477}
+.btn:hover,.btn:focus-visible{filter:brightness(.96)}
+.help-section,.booking-section{background:#fff}
+.paid-section{background:#edf1f7}
+.section-intro{max-width:760px;margin:0 auto 28px}
+.section-intro p{line-height:1.7;color:#42546a}
+.help-grid{max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.help-card{text-align:left;background:white;border:1px solid #dbe3ec;border-top:4px solid #e7c477;padding:24px;border-radius:10px;display:flex;flex-direction:column;align-items:flex-start;min-width:0;box-shadow:0 4px 15px #0001}
+.help-card h3{font-size:21px;margin:0 0 8px}
+.help-card p,.help-card li{line-height:1.65;color:#42546a}
+.help-card .btn{margin:12px 0 0;margin-top:auto}
+.price{font-size:32px;color:#091c38;display:block;margin:8px 0 18px}
+.fee-box{max-width:850px;margin:24px auto 0;background:#fff;padding:24px;border:1px solid #dbe3ec;border-radius:10px;text-align:left}
+.fee-table{width:100%;border-collapse:collapse}
+.fee-table th,.fee-table td{text-align:left;padding:12px 8px;border-bottom:1px solid #e0e6ed;overflow-wrap:anywhere}
+.fee-table th{background:#132e50;color:white}
+.fee-table th:last-child,.fee-table td:last-child{text-align:right}
+.fineprint{font-size:14px;line-height:1.6;color:#536378}
+.booking-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;max-width:1050px;margin:auto}
+.booking-form{text-align:left;padding:24px;background:#f4f6fa;border:1px solid #dbe3ec;border-radius:10px;min-width:0}
+.form-fields{display:grid;gap:9px}
+.form-fields label{font-size:15px;font-weight:bold;margin-top:8px}
+.form-fields select,.form-fields input{width:100%;min-width:0;padding:12px;border:1px solid #a8b6c6;border-radius:6px;background:#fff;color:#14243c;min-height:46px}
+.check-label{display:flex;align-items:flex-start;gap:10px;margin:18px 0;font-size:15px;line-height:1.5}
+.check-label input{width:19px;height:19px;flex:none}
+.booking-form .btn{margin-left:0;width:100%}
+.intake-card ol{padding-left:20px}
+.notice{padding:14px;background:#f4f6fa;border-radius:6px;margin-top:18px;width:100%}
+.notice p{margin:5px 0 0}
+@media(max-width:800px){.help-grid,.booking-layout{grid-template-columns:1fr}.help-card,.fee-box,.booking-form{padding:20px}.help-card .btn{width:100%;text-align:center}}
+@media(max-width:600px){nav{gap:10px;padding:12px}nav a{padding:8px;font-size:14px}.hero .btn{display:block;margin:12px auto;max-width:320px}section{padding:34px 14px}section h2{font-size:26px}.fee-table th,.fee-table td{font-size:14px;padding:11px 5px}.whatsapp-float{right:12px;bottom:12px;padding:11px 14px;font-size:14px}}
 </style>
 </head>
 
@@ -250,7 +285,7 @@ gap:15px;
 
 <h1>AMERICAN LEGAL VOICE</h1>
 
-<p>Legal Information & Attorney Connections</p>
+<p>Law Firm | Legal Assistance & Consultation</p>
 
 <p>🇺🇸 United States of America</p>
 
@@ -259,7 +294,10 @@ gap:15px;
 <nav>
 
 <a href="#home">Home</a>
-<a href="#services">Legal Services</a>
+<a href="#free-help">Free Legal Help</a>
+<a href="#paid-services">Paid Services</a>
+<a href="#services">Practice Areas</a>
+<a href="#booking">Booking</a>
 <a href="#about">About Us</a>
 <a href="#contact">Contact Us</a>
 
@@ -270,19 +308,52 @@ gap:15px;
 <h1>Your Voice. Your Rights. Your Future.</h1>
 
 <p>
-Explore Legal Information and Attorney Resources
-Across All 50 U.S. States.
+Free initial legal help and professional consultation requests across all 50 U.S. states and Washington, D.C.
+Legal services are available only where the responsible attorney is authorized to practice.
 </p>
 
-<a class="btn" href="#services">
-Explore Legal Services
-</a>
-
-<a class="btn" href="#contact">
-Contact Us
-</a>
+<a class="btn" href="#free-help">Get Free Legal Help</a>
+<a class="btn btn-outline" href="#paid-services">Explore Paid Services</a>
 
 </div>
+
+<section id="free-help" class="help-section">
+<div class="section-intro">
+<h2>Free Legal Help</h2>
+<p>Everyone deserves a clear understanding of their options. Request a free initial screening or explore legal resources without a fee.</p>
+</div>
+<div class="help-grid">
+<div class="help-card"><h3>Free initial screening</h3><p>Up to 15 minutes to identify your legal needs and discuss possible next steps, subject to availability.</p><strong class="price">$0</strong><a class="btn" href="#booking" data-plan="Free 15-minute initial screening">Request Free Help</a></div>
+<div class="help-card"><h3>Legal information</h3><p>Learn about common legal topics, rights and resources to help you make informed decisions.</p><a class="btn" href="legal-articles.html">Read Legal Articles</a></div>
+<div class="help-card"><h3>Pro bono and legal aid</h3><p>Ask about eligible free assistance or locate independent legal aid resources. Eligibility and availability vary.</p><a class="btn" href="https://www.usa.gov/legal-aid">Find Legal Aid</a></div>
+</div>
+</section>
+<section id="paid-services" class="paid-section">
+<div class="section-intro"><h2>Paid Legal Services</h2><p>Proposed fees in U.S. dollars. Final scope and fees are confirmed before engagement, subject to conflicts checks, jurisdiction and attorney availability.</p></div>
+<div class="help-grid">
+<div class="help-card"><h3>30-minute consultation</h3><strong class="price">$75</strong><p>Discuss an appropriate legal matter and potential next steps.</p><a class="btn" href="#booking" data-plan="30-minute consultation ($75)">Request Consultation</a></div>
+<div class="help-card"><h3>45-minute consultation</h3><strong class="price">$110</strong><p>Additional time for a more detailed discussion.</p><a class="btn" href="#booking" data-plan="45-minute consultation ($110)">Request Consultation</a></div>
+<div class="help-card"><h3>60-minute consultation</h3><strong class="price">$175</strong><p>Extended discussion of your legal needs.</p><a class="btn" href="#booking" data-plan="60-minute consultation ($175)">Request Consultation</a></div>
+</div>
+<div class="fee-box">
+<h3>Other proposed service fees</h3>
+<table class="fee-table"><thead><tr><th scope="col">Legal service</th><th scope="col">Proposed fee (USD)</th></tr></thead><tbody>
+<tr><td>Online consultation (scope confirmed first)</td><td>$100</td></tr>
+<tr><td>Priority consultation (not emergency response)</td><td>$250</td></tr>
+<tr><td>Second legal opinion</td><td>$150</td></tr>
+<tr><td>Legal notice</td><td>$150–$350</td></tr>
+<tr><td>Legal opinion</td><td>$200–$500</td></tr>
+<tr><td>Affidavit drafting</td><td>$75–$200</td></tr>
+<tr><td>Agreement / contract drafting</td><td>$200–$600</td></tr>
+<tr><td>Contract review</td><td>$150–$500</td></tr>
+<tr><td>Power of attorney drafting</td><td>$100–$300</td></tr>
+<tr><td>Demand letter</td><td>$150–$350</td></tr>
+<tr><td>Document review</td><td>$100–$400</td></tr>
+</tbody></table>
+<p class="fineprint">These estimates do not include court filing charges, third-party costs or services outside the agreed scope. No payment is collected by this website.</p>
+<a class="btn" href="#booking" data-plan="Other legal service / fee estimate">Request a Fee Estimate</a>
+</div>
+</section>
 
 <section id="services">
 
@@ -401,18 +472,13 @@ Contact Us
 <h2>About American Legal Voice</h2>
 
 <p>
-American Legal Voice is an independent legal
-information and attorney connection platform
-focused on helping individuals and businesses
-explore legal resources across the United States.
+American Legal Voice is a law firm focused on making legal assistance accessible to individuals and businesses. We welcome inquiries from across the United States, with legal advice and representation limited to matters for which the responsible attorney is appropriately licensed or otherwise authorized.
 </p>
 
 <br>
 
 <p>
-Our mission is to make legal information more
-accessible and help people understand their
-options when seeking qualified legal professionals.
+Our mission is to make legal information and professional assistance more accessible, through free initial screening, paid consultations and appropriate referrals when needed.
 </p>
 
 <br>
@@ -423,6 +489,43 @@ Get in Touch
 
 </section>
 
+<section id="booking" class="booking-section">
+<div class="section-intro"><h2>Request a Consultation</h2><p>Choose your service, jurisdiction and preferred appointment. Our team must confirm your request before it becomes a booking.</p></div>
+<div class="booking-layout">
+<form id="consultation-form" class="booking-form">
+<div class="form-fields">
+<label for="plan">Consultation type</label><select id="plan" required>
+<option value="">Select a service</option>
+<option>Free 15-minute initial screening</option>
+<option>30-minute consultation ($75)</option>
+<option>45-minute consultation ($110)</option>
+<option>60-minute consultation ($175)</option>
+<option>Online consultation ($100)</option>
+<option>Priority consultation ($250)</option>
+<option>Second legal opinion ($150)</option>
+<option>Other legal service / fee estimate</option>
+<option>Request a secure intake link</option>
+</select>
+<label for="jurisdiction">State or jurisdiction involved</label><select id="jurisdiction" required><option value="">Choose a state</option><option>Alabama</option><option>Alaska</option><option>Arizona</option><option>Arkansas</option><option>California</option><option>Colorado</option><option>Connecticut</option><option>Delaware</option><option>Florida</option><option>Georgia</option><option>Hawaii</option><option>Idaho</option><option>Illinois</option><option>Indiana</option><option>Iowa</option><option>Kansas</option><option>Kentucky</option><option>Louisiana</option><option>Maine</option><option>Maryland</option><option>Massachusetts</option><option>Michigan</option><option>Minnesota</option><option>Mississippi</option><option>Missouri</option><option>Montana</option><option>Nebraska</option><option>Nevada</option><option>New Hampshire</option><option>New Jersey</option><option>New Mexico</option><option>New York</option><option>North Carolina</option><option>North Dakota</option><option>Ohio</option><option>Oklahoma</option><option>Oregon</option><option>Pennsylvania</option><option>Rhode Island</option><option>South Carolina</option><option>South Dakota</option><option>Tennessee</option><option>Texas</option><option>Utah</option><option>Vermont</option><option>Virginia</option><option>Washington</option><option>West Virginia</option><option>Wisconsin</option><option>Wyoming</option><option>Washington, D.C.</option><option>Federal matter / not sure</option></select>
+<label for="topic">General practice area</label><select id="topic" required><option value="">Choose a practice area</option><option>Criminal Law</option><option>Civil Law</option><option>Family Law</option><option>Immigration Law</option><option>Business Law</option><option>Real Estate Law</option><option>Personal Injury</option><option>Contract Law</option><option>Tax Law</option><option>Employment Law</option><option>Consumer Protection</option><option>Estate Planning</option><option>Bankruptcy Law</option><option>Cyber Law</option><option>Intellectual Property</option><option>Corporate Law</option><option>Medical Malpractice</option><option>Legal Documentation</option><option>Dispute Resolution</option><option>General Legal Information</option><option>Not sure</option></select>
+<label for="date">Preferred date (optional)</label><input id="date" type="date">
+<label for="window">Preferred time (optional, Eastern Time)</label><select id="window"><option>No preference</option><option>Morning (9 AM–12 PM ET)</option><option>Afternoon (12–5 PM ET)</option></select>
+</div>
+<label class="check-label"><input id="agree" type="checkbox" required><span>I understand this is an initial request, not a confirmed booking or engagement. I will not include confidential facts, documents or sensitive personal information.</span></label>
+<button type="submit" class="btn">Prepare Email Request</button>
+<p id="form-status" role="status" aria-live="polite" class="fineprint"></p>
+<noscript><p>JavaScript is disabled. Please use the contact options below to request an appointment.</p></noscript>
+</form>
+<aside class="help-card intake-card" id="intake">
+<h3>Private Client Intake</h3>
+<p>For your protection, this public website does not accept case files, identity documents or confidential case descriptions.</p>
+<ol><li>Request a consultation or secure intake link using only the general category and jurisdiction.</li><li>Wait for a response about availability and the appropriate confidential communication channel.</li><li>Share sensitive information only through an approved private channel after instructions are provided.</li></ol>
+<a class="btn" href="#booking" data-plan="Request a secure intake link">Request Secure Intake Link</a>
+<p class="fineprint">A secure upload portal is not currently connected. This form prepares a regular email in your own mail app; email and WhatsApp are not substitutes for a secure client portal.</p>
+<div class="notice"><strong>Time-sensitive matter?</strong><p>Do not wait for an online reply if a court deadline is approaching. For an immediate emergency in the U.S., call 911.</p></div>
+</aside>
+</div>
+</section>
 <section id="contact">
 
 <h2>Contact American Legal Voice</h2>
@@ -484,7 +587,7 @@ initial contact messages.
 
 <p>Your Voice. Your Rights. Your Future.</p>
 
-<p>Legal Information Across the USA</p>
+<p>Legal Assistance Across the USA</p>
 
 <p>
 <a href="tel:+15054877018">
@@ -502,19 +605,11 @@ americanlegalvoice@gmail.com
 
 <strong>Legal Disclaimer:</strong>
 
-American Legal Voice is an independent legal
-information platform, not a law firm.
-We do not provide legal advice or legal
-representation. Information on this website
-is for general informational purposes only.
-Use of this website does not create an
-attorney-client relationship. For legal advice,
-consult an attorney licensed in the relevant
-jurisdiction.
+Website information is general and is not individualized legal advice. American Legal Voice welcomes nationwide inquiries, but Washington, D.C. bar admission alone does not authorize practice in all states. Legal services are offered only by attorneys who are licensed or otherwise authorized in the relevant jurisdiction. Submitting an inquiry does not by itself establish an attorney-client relationship or confirm representation. Prospective-client information is handled in accordance with applicable professional obligations. No outcome is guaranteed.
 
 </div>
 
-<p>© 2026 American Legal Voice. All Rights Reserved.</p>
+<p>© 2027 American Legal Voice. All Rights Reserved.</p>
 <p>
 <a href="/privacy-policy.html" style="color:#e6c478;">
 Privacy Policy
@@ -539,5 +634,33 @@ rel="noopener noreferrer">
 💬 WhatsApp
 </a>
 
+<script>
+(function(){
+  const form = document.getElementById('consultation-form');
+  const plan = document.getElementById('plan');
+  const date = document.getElementById('date');
+  const now = new Date();
+  date.min = new Date(now.getTime()-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+  document.querySelectorAll('[data-plan]').forEach(function(link){
+    link.addEventListener('click', function(){plan.value=link.dataset.plan;});
+  });
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    const body = [
+      'Hello American Legal Voice,',
+      '', 'I would like to request an initial appointment or intake link.',
+      'Service: '+plan.value,
+      'Jurisdiction: '+document.getElementById('jurisdiction').value,
+      'General practice area: '+document.getElementById('topic').value,
+      'Preferred date: '+(date.value||'No preference'),
+      'Preferred time: '+document.getElementById('window').value,
+      '', 'Please confirm availability and the next steps. I will wait for an approved private channel before sharing confidential information.'
+    ].join('\n');
+    document.getElementById('form-status').textContent='Your email draft is ready to open. Please review and send it in your mail app; no request has been received and no appointment is confirmed. If your mail app does not open, contact us using the email or phone below.';
+    window.location.href='mailto:americanlegalvoice@gmail.com?subject='+encodeURIComponent('Consultation / intake request')+'&body='+encodeURIComponent(body);
+  });
+})();
+</script>
 </body>
 </html>
