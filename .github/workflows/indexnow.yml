@@ -1,0 +1,29 @@
+name: Notify IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.html'
+      - 'sitemap.xml'
+      - '82e26ab9ef7aab6e148e12c2a01a7ff1.txt'
+      - '.github/workflows/indexnow.yml'
+      - 'scripts/indexnow.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Submit published canonical URLs
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+          EVENT_NAME: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/indexnow.py
